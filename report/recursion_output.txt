@@ -1,0 +1,22 @@
+CSC 301 Question 2: Recursive Problem Solving
+
+Factorial Tests
+0! = 1
+5! = 120
+7! = 5040
+
+Fibonacci Tests
+First 1 number(s): 0
+First 5 number(s): 0, 1, 1, 2, 3
+First 8 number(s): 0, 1, 1, 2, 3, 5, 8, 13
+
+String Reversal Tests
+"" reversed = ""
+"data" reversed = "atad"
+"recursion" reversed = "noisrucer"
+
+Binary Search Tests
+Search 10 in empty array: -1
+Search 9 in {3, 6, 9, 12, 15}: 2
+Search 7 in {3, 6, 9, 12, 15}: -1
+Search 64 in {2, 4, 8, 16, 32, 64, 128}: 5

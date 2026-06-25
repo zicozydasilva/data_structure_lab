@@ -1,0 +1,18 @@
+CSC 301 Question 1: Custom Singly Linked List
+
+Test Set 1: Beginning, middle, and end insertion
+After insertions: 10 -> 20 -> 30 -> 40
+After deleting position 2: 10 -> 20 -> 40
+
+Test Set 2: Delete by value
+Initial list: 5 -> 15 -> 25 -> 35
+After deleting value 25: 5 -> 15 -> 35
+Error: value 100 was not found.
+
+Test Set 3: Error handling
+Initial list: empty
+Error: cannot delete from an empty list.
+After inserting one item: 99
+Error: position 5 is outside the list.
+Error: position 4 is outside the list.
+After deleting value 99: empty
